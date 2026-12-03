@@ -117,7 +117,7 @@ Nov. 19, Thu
   : [Mehul Damani](https://damanimehul.github.io/)
 
 Nov. 24, Tue
-: Generative Models for Robotic Learning ([Slides](https://drive.google.com/file/d/1Q8Q9EUT_BhMlYWHWvHrHvlLZbDiHD9BV/view?usp=sharing))
+: [Generative Models for Robotic Learning](https://drive.google.com/file/d/1Yy2YQdP4BZSkrk55sAZ1WaNjZrqbDZpc/view?usp=sharing) ([Slides](https://drive.google.com/file/d/1Q8Q9EUT_BhMlYWHWvHrHvlLZbDiHD9BV/view?usp=sharing))
   : [Zilai Zeng](http://zilaiz.github.io/)
 
 Nov. 24, Tue
