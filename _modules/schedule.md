@@ -129,7 +129,7 @@ Dec. 1, Tue
   : Chen Sun
 
 Dec. 3, Thu
-: Video World Models for Robots
+: [Video World Models for Robots](https://drive.google.com/file/d/1fXGUvnr_XlSjiBJ4i1S8J5IbwAZa_iJy/view?usp=drive_link)
   : Zilai and Zitian
 
 Dec. 8, Tue
