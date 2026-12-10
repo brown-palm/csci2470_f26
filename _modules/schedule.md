@@ -144,3 +144,5 @@ Dec. 10, Thu
 
 Dec. 17, Thu
 : **Final**{: .label .label-purple} Final Project Deliverables Due
+: 1. [Favorite Project Voting Form](https://forms.gle/SCBV8t7wN4yQTMfv9)
+  1. [Deliverables Submission Form](https://forms.gle/4uNsAEFvoxvCbMTz8)
