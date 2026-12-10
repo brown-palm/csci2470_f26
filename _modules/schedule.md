@@ -138,7 +138,7 @@ Dec. 8, Tue
   1. [Slides](https://docs.google.com/presentation/d/10M2v0tcDTa8_BT6x92XM3XHbPy03AJTMvg7HoTLe_ao/edit?usp=sharing)
 
 Dec. 10, Thu
-: Final Project Presentations (2)
+: [Final Project Presentations (2)](https://drive.google.com/file/d/1uLhsQ5exHPybtwFIUx_xy1OHQASnBz-1/view?usp=sharing)
 : 1. [Handout](https://hackmd.io/qZT9xrVJRCeT8rEGRZaudA)
   1. [Slides](https://docs.google.com/presentation/d/10M2v0tcDTa8_BT6x92XM3XHbPy03AJTMvg7HoTLe_ao/edit?usp=sharing)
 
